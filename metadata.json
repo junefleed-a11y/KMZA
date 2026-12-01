@@ -1,0 +1,6 @@
+{
+  "name": "VRM2PMX Studio",
+  "description": "استوديو احترافي لتحويل شخصيات VRM إلى نماذج MMD PMX مع رسم العظام التلقائي ونقل الأوزان والتصدير الثنائي",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
